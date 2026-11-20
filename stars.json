@@ -1,9 +1,9 @@
 [
   {
     "full_name": "anomalyco/opencode",
-    "stargazers_count": 227443,
-    "open_issues_count": 4045,
-    "forks_count": 30823
+    "stargazers_count": 228127,
+    "open_issues_count": 3976,
+    "forks_count": 30963
   },
   {
     "full_name": "vercel-labs/ai-sdk-starter-xai",
@@ -13,43 +13,43 @@
   },
   {
     "full_name": "KoljaB/RealtimeTTS",
-    "stargazers_count": 4060,
-    "open_issues_count": 131,
-    "forks_count": 419
+    "stargazers_count": 4058,
+    "open_issues_count": 132,
+    "forks_count": 420
   },
   {
     "full_name": "EvanBacon/expo-rsc-movies",
     "stargazers_count": 279,
     "open_issues_count": 4,
-    "forks_count": 46
+    "forks_count": 47
   },
   {
     "full_name": "zaidmukaddam/scira",
-    "stargazers_count": 11947,
-    "open_issues_count": 30,
+    "stargazers_count": 11953,
+    "open_issues_count": 29,
     "forks_count": 1501
   },
   {
     "full_name": "miurla/morphic",
-    "stargazers_count": 9336,
+    "stargazers_count": 9342,
     "open_issues_count": 52,
     "forks_count": 2377
   },
   {
     "full_name": "vercel/ai",
-    "stargazers_count": 28027,
-    "open_issues_count": 1611,
-    "forks_count": 5638
+    "stargazers_count": 28103,
+    "open_issues_count": 1676,
+    "forks_count": 5665
   },
   {
     "full_name": "mickasmt/next-saas-stripe-starter",
-    "stargazers_count": 3017,
+    "stargazers_count": 3019,
     "open_issues_count": 1,
     "forks_count": 642
   },
   {
     "full_name": "pocketbase/pocketbase",
-    "stargazers_count": 61583,
+    "stargazers_count": 61578,
     "open_issues_count": 1,
     "forks_count": 3770
   },
@@ -61,9 +61,9 @@
   },
   {
     "full_name": "ollama/ollama",
-    "stargazers_count": 187325,
-    "open_issues_count": 4666,
-    "forks_count": 19118
+    "stargazers_count": 187711,
+    "open_issues_count": 4696,
+    "forks_count": 19181
   },
   {
     "full_name": "Sh4yy/cloudflare-email",
@@ -73,49 +73,49 @@
   },
   {
     "full_name": "facebookresearch/audiocraft",
-    "stargazers_count": 23896,
-    "open_issues_count": 402,
-    "forks_count": 2714
+    "stargazers_count": 23930,
+    "open_issues_count": 401,
+    "forks_count": 2718
   },
   {
     "full_name": "PromtEngineer/localGPT",
-    "stargazers_count": 22191,
+    "stargazers_count": 22190,
     "open_issues_count": 22,
-    "forks_count": 2448
+    "forks_count": 2449
   },
   {
     "full_name": "mlc-ai/mlc-llm",
-    "stargazers_count": 23403,
-    "open_issues_count": 373,
-    "forks_count": 2194
+    "stargazers_count": 23401,
+    "open_issues_count": 375,
+    "forks_count": 2207
   },
   {
     "full_name": "facebookresearch/AnimatedDrawings",
     "stargazers_count": 12808,
     "open_issues_count": 6,
-    "forks_count": 1204
+    "forks_count": 1205
   },
   {
     "full_name": "meta-llama/llama",
-    "stargazers_count": 59631,
+    "stargazers_count": 59645,
     "open_issues_count": 537,
-    "forks_count": 9760
+    "forks_count": 9769
   },
   {
     "full_name": "yangshun/front-end-interview-handbook",
-    "stargazers_count": 44002,
+    "stargazers_count": 43999,
     "open_issues_count": 11,
-    "forks_count": 5919
+    "forks_count": 5917
   },
   {
     "full_name": "h5bp/Front-end-Developer-Interview-Questions",
-    "stargazers_count": 60841,
+    "stargazers_count": 60838,
     "open_issues_count": 46,
-    "forks_count": 10952
+    "forks_count": 10950
   },
   {
     "full_name": "hxu296/leetcode-company-wise-problems-2022",
-    "stargazers_count": 11395,
+    "stargazers_count": 11399,
     "open_issues_count": 28,
     "forks_count": 2336
   },
@@ -127,14 +127,14 @@
   },
   {
     "full_name": "airbnb/javascript",
-    "stargazers_count": 148004,
-    "open_issues_count": 169,
-    "forks_count": 26509
+    "stargazers_count": 148019,
+    "open_issues_count": 171,
+    "forks_count": 26506
   },
   {
     "full_name": "TheAlgorithms/Python",
-    "stargazers_count": 226190,
-    "open_issues_count": 119,
-    "forks_count": 51338
+    "stargazers_count": 226325,
+    "open_issues_count": 125,
+    "forks_count": 51349
   }
 ]
