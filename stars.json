@@ -1,9 +1,9 @@
 [
   {
     "full_name": "anomalyco/opencode",
-    "stargazers_count": 228880,
-    "open_issues_count": 4074,
-    "forks_count": 31127
+    "stargazers_count": 229516,
+    "open_issues_count": 4187,
+    "forks_count": 31258
   },
   {
     "full_name": "vercel-labs/ai-sdk-starter-xai",
@@ -14,8 +14,8 @@
   {
     "full_name": "KoljaB/RealtimeTTS",
     "stargazers_count": 4060,
-    "open_issues_count": 133,
-    "forks_count": 419
+    "open_issues_count": 135,
+    "forks_count": 420
   },
   {
     "full_name": "EvanBacon/expo-rsc-movies",
@@ -25,116 +25,116 @@
   },
   {
     "full_name": "zaidmukaddam/scira",
-    "stargazers_count": 11955,
+    "stargazers_count": 11963,
     "open_issues_count": 29,
-    "forks_count": 1501
+    "forks_count": 1504
   },
   {
     "full_name": "miurla/morphic",
-    "stargazers_count": 9355,
+    "stargazers_count": 9366,
     "open_issues_count": 53,
-    "forks_count": 2379
+    "forks_count": 2380
   },
   {
     "full_name": "vercel/ai",
-    "stargazers_count": 28162,
-    "open_issues_count": 1689,
-    "forks_count": 5706
+    "stargazers_count": 28247,
+    "open_issues_count": 1740,
+    "forks_count": 5730
   },
   {
     "full_name": "mickasmt/next-saas-stripe-starter",
-    "stargazers_count": 3017,
+    "stargazers_count": 3018,
     "open_issues_count": 1,
     "forks_count": 643
   },
   {
     "full_name": "pocketbase/pocketbase",
-    "stargazers_count": 61567,
+    "stargazers_count": 61578,
     "open_issues_count": 1,
-    "forks_count": 3753
+    "forks_count": 3757
   },
   {
     "full_name": "magic-research/magic-animate",
-    "stargazers_count": 10884,
+    "stargazers_count": 10887,
     "open_issues_count": 109,
     "forks_count": 1068
   },
   {
     "full_name": "ollama/ollama",
-    "stargazers_count": 187981,
-    "open_issues_count": 4742,
-    "forks_count": 19167
+    "stargazers_count": 188286,
+    "open_issues_count": 4791,
+    "forks_count": 19224
   },
   {
     "full_name": "Sh4yy/cloudflare-email",
-    "stargazers_count": 1599,
+    "stargazers_count": 1600,
     "open_issues_count": 13,
     "forks_count": 358
   },
   {
     "full_name": "facebookresearch/audiocraft",
-    "stargazers_count": 23951,
-    "open_issues_count": 401,
-    "forks_count": 2720
+    "stargazers_count": 23978,
+    "open_issues_count": 402,
+    "forks_count": 2724
   },
   {
     "full_name": "PromtEngineer/localGPT",
-    "stargazers_count": 22193,
+    "stargazers_count": 22190,
     "open_issues_count": 22,
-    "forks_count": 2447
+    "forks_count": 2444
   },
   {
     "full_name": "mlc-ai/mlc-llm",
-    "stargazers_count": 23432,
+    "stargazers_count": 23515,
     "open_issues_count": 369,
-    "forks_count": 2187
+    "forks_count": 2186
   },
   {
     "full_name": "facebookresearch/AnimatedDrawings",
-    "stargazers_count": 12809,
+    "stargazers_count": 12811,
     "open_issues_count": 6,
     "forks_count": 1205
   },
   {
     "full_name": "meta-llama/llama",
-    "stargazers_count": 59649,
-    "open_issues_count": 536,
-    "forks_count": 9755
+    "stargazers_count": 59652,
+    "open_issues_count": 537,
+    "forks_count": 9758
   },
   {
     "full_name": "yangshun/front-end-interview-handbook",
-    "stargazers_count": 44002,
+    "stargazers_count": 43999,
     "open_issues_count": 11,
-    "forks_count": 5917
+    "forks_count": 5915
   },
   {
     "full_name": "h5bp/Front-end-Developer-Interview-Questions",
-    "stargazers_count": 60840,
+    "stargazers_count": 60837,
     "open_issues_count": 46,
-    "forks_count": 10937
+    "forks_count": 10939
   },
   {
     "full_name": "hxu296/leetcode-company-wise-problems-2022",
-    "stargazers_count": 11401,
+    "stargazers_count": 11403,
     "open_issues_count": 28,
     "forks_count": 2335
   },
   {
     "full_name": "airbnb/swift",
     "stargazers_count": 2769,
-    "open_issues_count": 1,
+    "open_issues_count": 2,
     "forks_count": 349
   },
   {
     "full_name": "airbnb/javascript",
     "stargazers_count": 148014,
     "open_issues_count": 170,
-    "forks_count": 26484
+    "forks_count": 26481
   },
   {
     "full_name": "TheAlgorithms/Python",
-    "stargazers_count": 226421,
-    "open_issues_count": 145,
-    "forks_count": 51344
+    "stargazers_count": 226497,
+    "open_issues_count": 159,
+    "forks_count": 51350
   }
 ]
